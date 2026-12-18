@@ -104,6 +104,10 @@ sentry {
 
   ignoredVariants.set(listOf("debug"))
 
+  autoInstallation {
+    sentryVersion.set(libs.versions.sentry.java)
+  }
+
   sizeAnalysis {
     enabled = providers.environmentVariable("GITHUB_ACTIONS").isPresent
   }
